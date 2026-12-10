@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\MiniFinLedger.API.props" />
+</Project>
