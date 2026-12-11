@@ -1,3 +1,6 @@
+using MiniFinLedger.API.Data;
+using MiniFinLedger.API.Interfaces;
+using MiniFinLedger.API.Repositories;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -5,7 +8,12 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSingleton<SqlConnectionFactory>();
+builder.Services.AddSingleton<IImportBatchRepository, ImportBatchRepository>();
 builder.Services.AddSwaggerGen();
+builder.Services.AddScoped<
+    IImportBatchRepository,
+    ImportBatchRepository>();
 
 var app = builder.Build();
 
