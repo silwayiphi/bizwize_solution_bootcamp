@@ -2,3 +2,6 @@ bin/
 obj/
 *.user
 appsettings.Local.json
+
+bin/
+obj/
