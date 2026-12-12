@@ -10,11 +10,11 @@
 using System;
 using System.Reflection;
 
-[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("d15f32b1-7063-4c86-b7d0-7505abb8a6b5")]
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("MiniFinLedger-local-v1")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiniFinLedger.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+34295767f36a7c23d825ab9537d37af65fabd23c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eac3325fb0e821a1c3a05381b46eefe33f4975d0")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiniFinLedger.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiniFinLedger.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

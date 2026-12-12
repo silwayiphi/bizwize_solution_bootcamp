@@ -1,29 +1,37 @@
 {
   "format": 1,
   "restore": {
-    "/mnt/c/Users/mthok/.vscode-shared/bizwize_solution_bootcamp/backend/MiniFinLedger.API.csproj": {}
+    "C:\\Users\\mthok\\bizwize_solution_bootcamp\\backend\\MiniFinLedger.API.csproj": {}
   },
   "projects": {
-    "/mnt/c/Users/mthok/.vscode-shared/bizwize_solution_bootcamp/backend/MiniFinLedger.API.csproj": {
+    "C:\\Users\\mthok\\bizwize_solution_bootcamp\\backend\\MiniFinLedger.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/mnt/c/Users/mthok/.vscode-shared/bizwize_solution_bootcamp/backend/MiniFinLedger.API.csproj",
+        "projectUniqueName": "C:\\Users\\mthok\\bizwize_solution_bootcamp\\backend\\MiniFinLedger.API.csproj",
         "projectName": "MiniFinLedger.API",
-        "projectPath": "/mnt/c/Users/mthok/.vscode-shared/bizwize_solution_bootcamp/backend/MiniFinLedger.API.csproj",
-        "packagesPath": "/home/mthokoh/.nuget/packages/",
-        "outputPath": "/mnt/c/Users/mthok/.vscode-shared/bizwize_solution_bootcamp/backend/obj/",
+        "projectPath": "C:\\Users\\mthok\\bizwize_solution_bootcamp\\backend\\MiniFinLedger.API.csproj",
+        "packagesPath": "C:\\Users\\mthok\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\mthok\\bizwize_solution_bootcamp\\backend\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/home/mthokoh/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\mthok\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {}
           }
@@ -32,12 +40,27 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "dependencies": {
+            "ClosedXML": {
+              "target": "Package",
+              "version": "[0.104.2, )"
+            },
+            "CsvHelper": {
+              "target": "Package",
+              "version": "[33.0.1, )"
+            },
             "Microsoft.Data.SqlClient": {
               "target": "Package",
               "version": "[5.2.3, )"
@@ -66,7 +89,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.134/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

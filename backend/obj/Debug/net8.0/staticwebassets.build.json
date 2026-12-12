@@ -1,11 +1,1 @@
-{
-  "Version": 1,
-  "Hash": "GKXX7bCNFYTg80nyvMGJoxg1bgc+szGN747dgOIG7RQ=",
-  "Source": "MiniFinLedger.API",
-  "BasePath": "_content/MiniFinLedger.API",
-  "Mode": "Default",
-  "ManifestType": "Build",
-  "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": []
-}
+{"Version":1,"Hash":"BMAyEAUTszN+b7Agvgo80qN9HZobekg1RR8JpAUi1+0=","Source":"MiniFinLedger.API","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}
