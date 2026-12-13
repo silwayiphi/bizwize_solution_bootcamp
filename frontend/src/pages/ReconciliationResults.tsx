@@ -1,0 +1,6 @@
+import {type LedgerState ,Table,date} from "../ledger";
+import {str} from "../api";
+export default function ReconciliationResults({state}:{state:LedgerState}) {
+const {run,results,search,F,status,ST,from,DF,to,DT,nav,exportFile,stats,resultCols,filter,filtered}=state;
+return (<>{stats}<div className="actions"><button disabled={!run} onClick={()=>exportFile('csv')}>↓ Export CSV</button><button disabled={!run} onClick={()=>exportFile('xlsx')}>↓ Export XLSX</button><button className="primary" onClick={()=>nav(4)}>Review Unmatched</button></div><div className="tabs">{['All','Matched','Unmatched'].map(s=><button className={status===s?'primary':''} key={s} onClick={()=>ST(s)}>{s} ({results.filter(r=>s==='All'||str(r,'MatchStatus')===s).length})</button>)}</div><section className="panel filters"><input placeholder="Search reference…" value={search} onChange={e=>F(e.target.value)}/><label>From <input type="date" value={from} onChange={e=>DF(e.target.value)}/></label><label>To <input type="date" value={to} onChange={e=>DT(e.target.value)}/></label><button onClick={()=>{F('');DF('');DT('');ST('All')}}>Clear filters</button></section><section className="panel"><Table rows={filtered} cols={resultCols}/></section></>);
+}
